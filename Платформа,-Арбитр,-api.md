@@ -35,3 +35,13 @@ Api между ними, далее можно будет работать на�
 * **FINISHED** - игра успешно закончена
 * **FINISHED_AND_SAVED** - результаты игры сохранены в БД
 * **ERROR** - произошла ошибка, которые привела к остановке моделирования игры / сохранения результатов
+
+## Пример использования
+```kotlin
+val gameArbitr = GameArbitr(game)
+gameArbitr.LoadAI(ai1, 0)
+gameArbitr.LoadAI(ai2, 1)
+gameArbitr.Start()
+...
+val snapshots = gameArbitr.GetSnapshots()
+```
