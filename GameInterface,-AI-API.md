@@ -14,6 +14,6 @@
 * NextPlayerID : int
 * PlayerData : Json
 
-# AI
+# AiInterface
 * NextStep(PlayerData : Json) : Json
 * GetStatus() : StatusCode
