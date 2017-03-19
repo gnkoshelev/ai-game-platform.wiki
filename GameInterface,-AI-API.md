@@ -1,5 +1,5 @@
 # GameInterface API
-* **LoadAi(ai: AI, id: int)** : StatusCode
+* **LoadAi(ai: AI, id: int) : StatusCode**
 * **NextStep(turn: PlayerTurn): GameTurn**
 * **GetStatus() : StatusCode**
 * **GameInit(gameSettings : Json) : StatusCode**
