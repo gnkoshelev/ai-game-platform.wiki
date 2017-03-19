@@ -4,7 +4,7 @@
 * **GetStatus() : StatusCode**
 * **GameInit(gameSettings : Json) : StatusCode**
 * **GetHelp() : Json**  Как настраивать игру
-* **GetResults() : Json **
+* **GetResults() : Json** _**TODO:_** Wait<Json> 
 
 ## PlayerTurn
 * **StatusCode : StatusCode**
