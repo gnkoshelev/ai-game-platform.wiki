@@ -12,10 +12,11 @@
 * NextPlayerID : int
 * PlayerData : Json
 
-## StatusCode _**TODO**_: подумать над использованием стандартных кодов ответа
+## StatusCode 
 * IS_OVER
 * SUCCESS
 * ...
+* _**TODO**_: подумать над использованием стандартных кодов ответа
 
 # AI
 * NextStep(PlayerData : Json) : Json
