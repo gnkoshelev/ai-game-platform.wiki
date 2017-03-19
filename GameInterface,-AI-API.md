@@ -2,6 +2,8 @@
 * LoadAi(ai: AI, id: int) : StatusCode
 * NextStep(turn: PlayerTurn): GameTurn
 * GetStatus() : StatusCode
+* GameInit(gameSettings : Json) : StatusCode
+* GetHelp() : Json // Как настраивать игру
 
 ## PlayerTurn
 * StatusCode : StatusCode
